@@ -1,0 +1,15 @@
+{
+  "name": "dx-test-multitenant",
+  "private": true,
+  "type": "module",
+  "description": "CES-1753 multi-tenant sandbox",
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@10.34.5+sha512.a4ee05f2f73658255bd6a89859c065a45c28a57daefae2c893a168ee2b73168c37b91e83e57ea67654ad03f03031746430e8bce38e362e042605fb8abc80192e",
+  "devDependencies": {
+    "@devcontainers/cli": "^0.87.0",
+    "@nx/eslint": "^23.1.0",
+    "@nx/js": "^23.1.0",
+    "@nx/vitest": "^23.1.0",
+    "nx": "23.1.0"
+  }
+}
